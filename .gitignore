@@ -1,0 +1,5 @@
+data/
+runs/
+*.pt
+*.safetensors
+__pycache__/
